@@ -12,15 +12,12 @@
             <div class="col-12 col-md-8">
                 <div class="card shadow-sm">
                     <div class="card-body">
-                        <h1 class="card-title mb-3">{{ $post['title'] }}</h1>
                         <p class="text-muted mb-4">Post ID: {{ $post['id'] }}</p>
+                        <h1 class="card-title mb-3">{{ $post['title'] }}</h1>
                         <p class="card-text">{{ $post['body'] }}</p>
-                        <div class="mt-4 d-flex gap-2">
-                            <a href="{{ route('posts.edit', $post['id']) }}" class="btn btn-secondary">Edit</a>
-                            <a href="{{ route('posts.delete', $post['id']) }}" class="btn btn-danger">Delete</a>
-                            <a href="{{ route('posts.index') }}" class="btn btn-outline-primary">Back</a>
-                        </div>
-                    </div>
+                        
+                    </div>        
+                    <a href="{{ route('posts.index') }}" class="btn btn-outline-primary">Back</a>
                 </div>
             </div>
         </div>
