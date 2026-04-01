@@ -27,7 +27,11 @@
                                 <div class="btn-group" role="group" aria-label="Actions">
                                     <a href="{{ route('posts.show', $post['id']) }}" class="btn btn-sm btn-outline-primary">View</a>
                                     <a href="{{ route('posts.edit', $post['id']) }}" class="btn btn-sm btn-outline-secondary">Edit</a>
-                                    <a href="{{ route('posts.delete', $post['id']) }}" class="btn btn-sm btn-outline-danger">Delete</a>
+                                    <form action="{{ route('posts.destroy', $post['id']) }}" method="POST" class="d-inline">
+                                        @csrf
+                                        @method('DELETE')
+                                        <button type="submit" class="btn btn-sm btn-outline-danger" style="border-top-left-radius: 0; border-bottom-left-radius: 0;">Delete</button>
+                                    </form>
                                 </div>
                             </div>
                         </div>
